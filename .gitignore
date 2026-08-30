@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Python cache (if you run `python -m http.server`)
+__pycache__/
+*.pyc
+
+# Node (if you ever use `npx serve`)
+node_modules/
+npm-debug.log*
